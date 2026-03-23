@@ -9,4 +9,6 @@ def cheq_passtrength(password):
     if any(c.islower() for c in password):
         strength +=1
     
-    if 
+    if any(c.isupper() for c in password):
+        strength +=1
+        
