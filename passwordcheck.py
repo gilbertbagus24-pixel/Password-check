@@ -21,7 +21,7 @@ def cheq_passtrength(password):
     if strength <=2:
         return "Weak"
 
-    else if strength <=4:
+    elif strength <=4:
         return "Medium"
 
     else:
